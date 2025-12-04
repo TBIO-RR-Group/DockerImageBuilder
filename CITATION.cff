@@ -1,0 +1,30 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+type: software
+title: "Docker Image Builder"
+abstract: "A robust method for constructing Docker images for reproducible research using hierarchical build scripts and configuration files."
+authors:
+  - family-names: Bruccoleri
+    given-names: Robert
+    orcid: "https://orcid.org/0009-0001-5687-4554"
+    affiliation: "Congenomics, LLC"
+  - family-names: Russo
+    given-names: Mark
+    orcid: "https://orcid.org/0000-0002-5403-3989"
+    affiliation: "The College of New Jersey, Department of Computer Science"
+  - family-names: Smith
+    given-names: Andrew
+    orcid: "https://orcid.org/0009-0009-6515-1671"
+    affiliation: "Informatics & Predictive Sciences, Bristol Myers Squibb"
+  - family-names: Chasalow
+    given-names: Scott D.
+    orcid: "https://orcid.org/0000-0003-1513-0249"
+    affiliation: "Informatics & Predictive Sciences, Bristol Myers Squibb"
+repository-code: "https://github.com/TBIO-RR-Group/DockerImageBuilder"
+license: Apache-2.0
+keywords:
+  - docker
+  - reproducible-research
+  - computational-environments
+  - bioinformatics
+  - containers
