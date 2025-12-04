@@ -62,6 +62,10 @@ The entire build process is captured in version-controlled configuration files, 
 * The user can control which steps in the build run (or don't run) by editing `build_scripts/generate_master_build_script.sh`.
 * Some scripts exist in the repo but are unused to show how different software/packages could potentially be installed. These can be found in `build_scripts/efs` with the prefix BUILD_*.
 
+## Contributing
+
+Contributions are welcome! Please open an issue or submit a pull request on our [GitHub repository](https://github.com/TBIO-RR-Group/DockerImageBuilder). By contributing, you agree that your contributions will be licensed under the Apache License 2.0.
+
 ## Dependencies
 
 * Docker
